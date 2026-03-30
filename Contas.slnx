@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Contas.Domain/Contas.Domain.csproj" Id="5e2706cc-14fc-4b8f-b78d-3b03fce6ab74" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
